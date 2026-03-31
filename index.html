@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Loading System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader-wrapper" class="loader-wrapper">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <h2 class="loading-text">Loading Startup Details...</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="main-content hidden">
+        <header class="header">
+            <h1>Dashboard</h1>
+            <button id="reload-btn" class="btn">Reload App</button>
+        </header>
+
+        <main class="dashboard-area">
+            <div class="success-message">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" class="success-icon" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <h2>App Loaded Successfully</h2>
+                <p>Enjoy the smooth transition and clean UI!</p>
+            </div>
+            
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>Module</th>
+                            <th>Load Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge success">Active</span></td>
+                            <td>Authentication Core</td>
+                            <td>0.5s</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge success">Active</span></td>
+                            <td>Database Connection</td>
+                            <td>1.2s</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge success">Active</span></td>
+                            <td>User Interface Assets</td>
+                            <td>0.8s</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
